@@ -1,1 +1,2 @@
-* http://docs.docker.com/mac/step_one/
+- Install Docker Mac OS X http://docs.docker.com/mac/step_one/
+- Heroku - Build and Deploy with Docker https://devcenter.heroku.com/articles/docker
