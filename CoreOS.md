@@ -30,7 +30,9 @@ core@localhost ~ $ docker run -it --entrypoint="/opt/julia/bin/julia" julialang/
   | | |_| | | | (_| |  |  Version 0.4.1 (2015-11-08 10:33 UTC)
  _/ |\__'_|_|_|\__'_|  |  Official http://julialang.org/ release
 |__/                   |  x86_64-unknown-linux-gnu
+```
 
+```
 core@localhost ~ $ docker run -it --entrypoint="/opt/julia/bin/julia" julialang/julia:v0.5.0-dev
                _
    _       _ _(_)_     |  A fresh approach to technical computing
