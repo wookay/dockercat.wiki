@@ -1,3 +1,6 @@
+* coreos_production_vmware_ova.ova
+ - https://coreos.com/os/docs/latest/booting-on-vmware.html
+
 * 부팅
  - http://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=2104303
 ```
