@@ -1,24 +1,26 @@
-* coreos_production_vmware_ova.ova
- - https://coreos.com/os/docs/latest/booting-on-vmware.html
+# vmware에 설치
+ * coreos_production_vmware_ova.ova
+  - https://coreos.com/os/docs/latest/booting-on-vmware.html
 
-* 부팅
- - http://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=2104303
+ * 부팅
+  - http://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=2104303
 ```
 coreos.autologin
 ```
 
-* 패스워드 설정
+ * 패스워드 설정
 ```
 $ sudo passwd core
 ```
 
-* 접속
+ * 접속
 ```
 $ ssh core@
 ```
 
-* Docker Hub
- - https://hub.docker.com/r/julialang/julia/tags/
+# 도커
+ * Docker Hub
+  - https://hub.docker.com/r/julialang/julia/tags/
 
 ```
 core@localhost ~ $ docker run -it --entrypoint="/opt/julia/bin/julia" julialang/julia:v0.4.1
