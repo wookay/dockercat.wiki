@@ -8,3 +8,9 @@ boot2docker up
 boot2docker start
 boot2docker stop
 ```
+
+
+```
+λ ~ boot2docker status
+running
+```
